@@ -1,0 +1,3 @@
+,MAE,RMSE
+Persistence (baseline),5.27,7.51
+"XGBoost, predicting change",5.02,7.08
