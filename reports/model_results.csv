@@ -1,0 +1,5 @@
+,Train MAE,Test MAE,Test RMSE,Test MAE vs baseline (%)
+Persistence (baseline),9.24,5.273,7.51,0.0
+Linear Regression,8.98,5.309,7.114,-0.685
+Random Forest,6.007,5.27,7.29,0.058
+XGBoost,4.974,5.144,7.194,2.45
