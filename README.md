@@ -15,6 +15,8 @@ Can we accurately forecast tomorrow's PM2.5 concentration from recent PM2.5 read
 ## Data Sources
 - Air4Thai / OpenAQ: daily PM2.5 measurements
 - Open-Meteo API: historical weather data
+- PM2.5: CAMS ENSEMBLE data via Open-Meteo Air Quality API (modelled, not ground-station)
+- Weather: Open-Meteo Historical Weather API
 
 ## Methods
 Data cleaning, exploratory analysis, lag and calendar feature engineering, time-based train/test split, and model comparison (Linear Regression, Random Forest, XGBoost).
